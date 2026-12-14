@@ -1,46 +1,25 @@
-<a href="https://mingyue329.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/almanac/moon-night-small.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/almanac/moon-night.svg">
-    <source media="(max-width: 600px)" srcset="assets/almanac/moon-paper-small.svg">
-    <img width="100%" src="assets/almanac/moon-paper.svg" alt="明月几时有｜青山吞吐古今月。远山落进湖面，月下有一线倒影。">
-  </picture>
-</a>
+## 明月几时有
 
-### 序　About me
+大学读的电子商务，前端是自己学的。现在做数字孪生，平时用 HT.js 写场景交互。
 
-做数字孪生可视化，业余写前端笔记，也玩单机游戏。
+[个人网站](https://mingyuejiu.com/)　·　[做过的项目](https://mingyuejiu.com/projects/)　·　[随手记](https://mingyuejiu.com/blog/)
 
-## 作　Selected works
+### [Lunette 场景编辑器](https://mingyuejiu.com/projects/lunette/)
 
-<a href="https://mingyue329.github.io/"><img width="49%" src="assets/almanac/journal.png" alt="明月几时有 · 个人网站实景，打开网站"></a>
-<a href="works/miniht.md"><img width="49%" src="assets/almanac/model-study.svg" alt="miniht · 节点与连线草图，阅读开发记录"></a>
+左边拖一下循环泵，右边的三维模型跟着走。绕几个弯都行，松手才算一步。
 
-**[明月几时有的笔记 ↗](https://mingyue329.github.io/)**　Vue · TypeScript · Vite<br>
-个人站收录前端笔记、项目记录和游后记。首页可以切换五幅山水主题。
+[![打开 Lunette 试用版，左侧是泵站平面图，右侧是同一组设备的三维视图](assets/lunette.jpg)](https://mingyuejiu.com/projects/lunette/)
 
-**[miniht · 开发手稿 ↗](works/miniht.md)**　TypeScript · Konva · 开发中<br>
-正在做的二维场景编辑器，先实现节点、连线和属性编辑。
+[动手拖一下](https://mingyuejiu.com/projects/lunette/)　·　[确认前温度变了怎么办？](https://mingyuejiu.com/projects/lunette/#preview)
 
-### 迹　My journey
+### 和 HT.js 打交道
 
-**2022 年左右**　读电子商务时自学前端。<br>
-**工作以后**　为方便在本地改场景代码，写了个 Python 代理。桌面版试过 Electron，后来换成 Tauri 和 React。<br>
-我在公司演示过这套本地开发流程。
+- **[miniht](works/miniht.md)**　我用 TypeScript 把平时常用的几个 API 自己写了一遍。挑了个例子放在网上，可以[把供水管改接到流量计上](https://mingyuejiu.com/projects/#miniht)，再删掉储水罐。
+- **[本地代理](https://mingyuejiu.com/blog/local-ht-development/)**　图纸和模型都在线上，我想在自己电脑上改代码。从一个 Python 脚本写到了桌面版。
+- **[ht-project-skill](https://github.com/mingyue329/ht-project-skill)**　接手老项目时怎么认模板、找入口，还有写脚本时常翻的 API。
 
-### 器　Technology
+### 下班以后
 
-<img src="assets/almanac/web.svg" width="18" alt="">　**页面**　Vue、TypeScript、Vite<br>
-<img src="assets/almanac/scene.svg" width="18" alt="">　**场景**　HT.js、Cesium<br>
-<img src="assets/almanac/app.svg" width="18" alt="">　**桌面**　Tauri、React。用在本地代理和搜索词排名查询工具里。<br>
-<img src="assets/almanac/study.svg" width="18" alt="">　**在试**　用 Konva 做二维编辑，后续计划用 Three.js 接入三维视图。
+给做电商的朋友写过一个查搜索词排名的小工具，双击打开就能对比今天和昨天的排名。报酬是一顿饭。
 
-### 记　Development notes
-
-[把首页从黑黄模板改成五幅国风画](https://mingyue329.github.io/blog/site-redesign/)<br>
-[HT 项目手记](https://github.com/mingyue329/ht-project-skill)<br>
-[大学时的 yyzx](https://github.com/mingyue329/yyzx)
-
----
-
-<p align="center"><sub>尾　·　Epilogue</sub><br>☾　绿树低昂朝暮风<br><a href="https://mingyuejiu.com">mingyuejiu.com</a>　·　<a href="https://mingyue329.github.io/blog/">翻一页笔记</a></p>
+平时爱玩单机。为了和国外朋友联机，我还折腾过一个 [Discord 双语字幕小窗](https://github.com/mingyue329/discord-translate)。语音接入一直没跑顺，最后开黑用的还是别人的翻译软件。
