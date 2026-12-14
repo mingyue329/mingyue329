@@ -1,6 +1,6 @@
 ## 明月几时有
 
-大学读的电子商务，前端是自己学的。现在做数字孪生，平时用 HT.js 写场景交互。
+大学读的电子商务，前端是自己学的。工作里做三维可视化，业余给自己写了个场景编辑器。
 
 [个人网站](https://mingyuejiu.com/)　·　[做过的项目](https://mingyuejiu.com/projects/)　·　[随手记](https://mingyuejiu.com/blog/)
 
@@ -12,11 +12,11 @@
 
 [动手拖一下](https://mingyuejiu.com/projects/lunette/)　·　[确认前温度变了怎么办？](https://mingyuejiu.com/projects/lunette/#preview)
 
-### 和 HT.js 打交道
+### 另外几个小项目
 
-- **[miniht](works/miniht.md)**　我用 TypeScript 把平时常用的几个 API 自己写了一遍。挑了个例子放在网上，可以[把供水管改接到流量计上](https://mingyuejiu.com/projects/#miniht)，再删掉储水罐。
-- **[本地代理](https://mingyuejiu.com/blog/local-ht-development/)**　图纸和模型都在线上，我想在自己电脑上改代码。从一个 Python 脚本写到了桌面版。
-- **[ht-project-skill](https://github.com/mingyue329/ht-project-skill)**　接手老项目时怎么认模板、找入口，还有写脚本时常翻的 API。
+- **[Three Lab](https://mingyuejiu.com/projects/#three-lab)**　我用 Three.js 做了 23 个小实验。挑一个试试，把画面从横幅切成竖幅，看看相机得退多远才能拍全设备。
+- **[miniht](works/miniht.md)**　用 TypeScript 写节点和连线。[先改接水管，再删掉储水罐](https://mingyuejiu.com/projects/#miniht)，跟直接删罐比，图上会多留一根管子。
+- **[本地代理](https://mingyuejiu.com/blog/local-ht-development/)**　图纸和模型都在线上，我想在自己电脑上改代码。起初写了个 Python 脚本，后来用 Tauri 做了桌面版。
 
 ### 下班以后
 
